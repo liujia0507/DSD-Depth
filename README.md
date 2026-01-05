@@ -40,7 +40,7 @@ The framework is designed to improve depth estimation accuracy under **severe il
 
 ### 1. Conditional Diffusion Model Fine-Tuning Dataset
 
-This dataset is used to fine-tune the conditional diffusion model for adverse-condition image synthesis.
+This dataset is used to fine-tune the conditional diffusion model for adverse-condition image synthesis.Download the dataset from [here](https://pan.baidu.com/s/1Xxw-WU-3BrfK_qv2XCo2DQ?pwd=AuN9).
 
 | Scene Type | Training Samples | Validation Samples |
 | ---------- | ---------------- | ------------------ |
